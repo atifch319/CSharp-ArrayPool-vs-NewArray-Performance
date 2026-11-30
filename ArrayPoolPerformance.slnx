@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/ArrayPoolPerformance.Benchmarks/ArrayPoolPerformance.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/ArrayPoolPerformance.Api/ArrayPoolPerformance.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ArrayPoolPerformance.IntegrationTests/ArrayPoolPerformance.IntegrationTests.csproj" />
+    <Project Path="tests/ArrayPoolPerformance.UnitTests/ArrayPoolPerformance.UnitTests.csproj" />
+  </Folder>
+</Solution>
